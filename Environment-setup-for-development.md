@@ -1,8 +1,8 @@
 # Download and install:
 
-	1. Download Eclipse EMF according your platform from <http://www.eclipse.org/downloads/>;
+	1. Download Eclipse EMF according your platform from <http://www.eclipse.org/downloads/> ;
 	2. Install Eclipse EMF and run it;
-	3. Install the necessary modeling components (Acceleo, Sirius, Ecore Tools and OCL Tools, and so one) selecting them from: **Help >> Install Modeling Components** menu:
+	3. Install the necessary modeling components (Acceleo, Sirius, Ecore Tools and OCL Tools, and so one) selecting them from **Help >> Install Modeling Components** menu:
 
 	4. Install the Eclipse UML Plug-in from [here](http://www.eclipse.org/modeling/mdt/downloads/?project=uml2);
 	5. For more information about Eclipse UML Plug-in access [here](http://wiki.eclipse.org/MDT-UML2).
