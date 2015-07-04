@@ -1,1 +1,1 @@
-<Strong> Welcome to the FrameWeb-Martins-2015 wiki!<\Strong>
+<strong> Welcome to the FrameWeb-Martins-2015 wiki!</strong>
