@@ -10,6 +10,35 @@ We are now working on a FrameWeb Method upgrade (<a title="FrameWeb 2015" href=
 
 More details about the FrameWeb Method can be found at the <a href="http://nemo.inf.ufes.br/projects/frameweb/">FrameWeb project</a> website.
 
+<strong>FrameWeb 2015</strong>
+
+With the pass of the time arise the necessity to enlarge the <a href=" http://inf.ufes.br/~bfmartins/?page_id=495">FrameWeb 2007</a> method capacity, not only adding new frameworks and technologies but allowing greater flexibility at this process.
+
+<strong>Proposal</strong>
+
+In this work we propose some important features for FrameWeb method:
+<ol>
+	<li>A meta-model for FrameWeb, fully-compliant with UML 2.0, serving as the formal abstract syntax for the FrameWeb language, based on the UML profile proposed in[1] with the necessary revisions;</li>
+	<li>A flexible approach which allows different frameworks instances to be used with FrameWeb, allowing the designer to choose which combination is more appropriate according the software requirements and organizational context;</li>
+	<li>A FrameWeb design tool prototype, which uses the \frameweb meta-model as foundation and can help designers on applying the method to the development of a particular Web Information System (WIS).</li>
+</ol>
+Other related publications can be found at the <a href="http://nemo.inf.ufes.br/projects/frameweb/">FrameWeb project</a> website and this research source code at the <a href="https://github.com/bfmartins/FrameWeb-Martins-2015">GitHub</a>.
+
+<strong>Research fulfilled commitments:</strong>
+<ul>
+	<li>Study of cases using FrameWeb Method (SCAP);</li>
+	<li>Definition of differences and similarities of FrameWeb Method use based on the study of cases made;</li>
+	<li>To design FrameWeb meta-model, adding the necessary improvements;</li>
+	<li>To develop a simple Tree View FrameWeb prototype tool;</li>
+	<li>To model a set of different frameworks (JSF, Struts2, VRaptor, JPA, Hibernate, and others) and standards (JSTL, HTML4, and others) definitions for FrameWeb use.</li>
+</ul>
+<strong>Research next commitments:</strong>
+<ul>
+	<li>To develop and implement all OCL validations;</li>
+	<li>To develop a Graphical FrameWeb prototype tool;</li>
+	<li>To develop a FrameWeb Method ontology.</li>
+</ul>
+
 <strong>References</strong>
 <ol>
 	<li>V. E. S. Souza and R. A. Falbo,<a href="http://dl.acm.org/citation.cfm?doid=1352694.1352698">“FrameWeb: A Framework-based Design Method for Web Engineering”</a>, in Proc. of the 2007 Euro American Conference on Telematics and Information Systems, 2007.</li>
