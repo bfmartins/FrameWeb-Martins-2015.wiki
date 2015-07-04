@@ -4,7 +4,7 @@ To setup the environment for development, follow the steps below:
 <ol>
 	<li>Download <a href="http://www.eclipse.org/downloads/">Eclipse EMF</a> according your platform;</li>
 	<li>Install EMF Eclipse according this <a href="https://wiki.eclipse.org/EMF/Installation">guide</a> and run it;</li>
-	<li>Open the menu <em>Help &gt;&gt; Install Modeling Components</em> and install the necessary modeling components:
+	<li>Open <em>"Help &gt;&gt; Install Modeling Components"</em> menu and install the necessary modeling components:
 <ul>
 	<li><a href="http://www.eclipse.org/acceleo/">Acceleo</a>;</li>
 	<li><a href="http://www.eclipse.org/ecoretools/">Ecore Tools</a>;</li>
