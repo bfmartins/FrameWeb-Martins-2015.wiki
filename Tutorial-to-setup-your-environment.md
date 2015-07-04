@@ -21,5 +21,8 @@ Now you are ready to import FrameWeb projects.
 
 To import FrameWeb projects to your environment you must follow the next steps:
 <ol>
-	<li>;</li>
+	<li>If you want to collaborete with us you can use the <a href="https://github.com/bfmartins/FrameWeb-Martins-2015">GitHub</a> resourses for it;</li>
+	<li>If you just want to know research and run our code you just download the necessary resources at this <a href="https://github.com/bfmartins/FrameWeb-Martins-2015">GitHub</a>;</li>
+	<li>Then you need to import the EMF projects on your environment using this tutorial.</li>
 </ol>
+More information can be found at <a href="http://www.eclipse.org/modeling/emf/docs/">Eclipse EMF Documentation</a> page. And an other good EMF tutorial can be found <a href="http://www.vogella.com/tutorials/EclipseEMF/article.html">here</a>.
