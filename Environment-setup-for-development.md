@@ -1,4 +1,6 @@
-# Download and install:
+# Download and install
+
+To setup the environment for development, follow the steps below:
 
 	1. Download Eclipse EMF according your platform from <http://www.eclipse.org/downloads/> ;
 	2. Install Eclipse according this guide <http://wiki.eclipse.org/Eclipse/Installation/> EMF and run it;
