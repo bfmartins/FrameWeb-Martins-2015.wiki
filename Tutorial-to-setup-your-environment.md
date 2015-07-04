@@ -23,6 +23,6 @@ To import FrameWeb projects to your environment you must follow the next steps:
 <ol>
 	<li>If you want to collaborete with us you can use the <a href="https://github.com/bfmartins/FrameWeb-Martins-2015">GitHub</a> resourses for it;</li>
 	<li>If you just want to know research and run our code you just download the necessary resources at this <a href="https://github.com/bfmartins/FrameWeb-Martins-2015">GitHub</a>;</li>
-	<li>Then you need to import the EMF projects on your environment using this tutorial.</li>
+	<li>Then you need to import the EMF projects on your environment using this <a href="https://wiki.eclipse.org/Sirius/Tutorials/4MinTutorial#Import_the_projects_containing_the_sample_Domain_Model">tutorial</a>.</li>
 </ol>
-More information can be found at <a href="http://www.eclipse.org/modeling/emf/docs/">Eclipse EMF Documentation</a> page. And an other good EMF tutorial can be found <a href="http://www.vogella.com/tutorials/EclipseEMF/article.html">here</a>.
+More information can be found at <a href="http://www.eclipse.org/modeling/emf/docs/">Eclipse EMF Documentation</a> page or on <a href="http://help.eclipse.org/luna/index.jsp?topic=%2Forg.eclipse.emf.doc%2Ftutorials%2Fclibmod%2Fclibmod.html">EMF Developer Guide</a>. An other good EMF tutorial can be found <a href="http://www.vogella.com/tutorials/EclipseEMF/article.html">here</a>.
