@@ -36,7 +36,7 @@ FrameWeb implementation is composite by different EMF projects:
 	<li>br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.Hibernate.</li>
 </ul>
 </li>
-	<li>FrameWeb case of studies:
+	<li>FrameWeb proof of concept (SCAP Designs):
 <ul>
 	<li>br.ufes.inf.nemo.FrameWeb_Martins2015.proof.Souza2007;</li>
 	<li><a href="https://github.com/bfmartins/FrameWeb-Martins-2015/tree/master/br.ufes.inf.nemo.FrameWeb_Martins2015.proof.Borlini2014">br.ufes.inf.nemo.FrameWeb_Martins2015.proof.Borlini2014</a>;</li>
