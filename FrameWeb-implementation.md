@@ -32,16 +32,27 @@ FrameWeb implementation is composite by different EMF projects:
 	<li><a href="https://github.com/bfmartins/FrameWeb-Martins-2015/tree/master/br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.MVC.JSF">br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.MVC.JSF</a>;</li>
 	<li><a href="https://github.com/bfmartins/FrameWeb-Martins-2015/tree/master/br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.Struts2">br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.Struts2</a>;</li>
 	<li><a href="https://github.com/bfmartins/FrameWeb-Martins-2015/tree/master/br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.VRaptor">br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.VRaptor</a>;</li>
-	<li>br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.Hibernate;</li>
+	<li>br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.JPA;</li>
+	<li>br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.Hibernate.</li>
 </ul>
 </li>
 	<li>FrameWeb case of studies:
 <ul>
+	<li>br.ufes.inf.nemo.FrameWeb_Martins2015.proof.Souza2007;</li>
 	<li><a href="https://github.com/bfmartins/FrameWeb-Martins-2015/tree/master/br.ufes.inf.nemo.FrameWeb_Martins2015.proof.Borlini2014">br.ufes.inf.nemo.FrameWeb_Martins2015.proof.Borlini2014</a>;</li>
 	<li><a href="https://github.com/bfmartins/FrameWeb-Martins-2015/tree/master/br.ufes.inf.nemo.FrameWeb_Martins2015.proof.Prado2015">br.ufes.inf.nemo.FrameWeb_Martins2015.proof.Prado2015</a>.</li>
 </ul>
 </li>
+	<li>Other FrameWeb research data:
+<ul>
+	<li>SCAP (portuguese only):
+<ul>
+	<li>Elicitation requirements and Analysis (<a href="http://www.inf.ufes.br/~vitorsouza/wp-content/uploads/academia-br-supervisions-2014-duarte.pdf">Borlini2014</a> and <a href="http://www.inf.ufes.br/~vitorsouza/wp-content/uploads/academia-br-supervisions-2015-prado.pdf">Prado2015</a>);</li>
+	<li>SCAP implementations (Borlini2014 and <a href="https://github.com/vitorsouza/tcc-rodolfo-prado">Prado2015</a>).</li>
 </ul>
 </li>
 </ul>
-&nbsp;
+</li>
+</ul>
+</li>
+</ul>
