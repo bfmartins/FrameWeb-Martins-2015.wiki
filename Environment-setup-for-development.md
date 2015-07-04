@@ -6,4 +6,4 @@
 	4. Install the Eclipse UML Plug-in from [here](http://www.eclipse.org/modeling/mdt/downloads/?project=uml2);
 	5. For more information about Eclipse UML Plug-in access [here](http://wiki.eclipse.org/MDT-UML2).
 
-Now you are ready to start the project.
+Now you are ready to import FrameWeb projects.
