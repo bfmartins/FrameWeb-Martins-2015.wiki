@@ -3,7 +3,7 @@
 On this wiki you will find:
 <ul>
 	<li><a href="https://github.com/bfmartins/FrameWeb-Martins-2015/wiki/Environment-setup-for-development">A tutorial to setup your environment</a>;</li>
-	<li><a href="https://github.com/bfmartins/FrameWeb-Martins-2015/wiki/FrameWeb-Method">Details about FrameWeb Method</a>.</li>
+	<li><a href="https://github.com/bfmartins/FrameWeb-Martins-2015/wiki/FrameWeb-Method">Informations about FrameWeb Method</a>.</li>
 </ul>
 &nbsp;
 
