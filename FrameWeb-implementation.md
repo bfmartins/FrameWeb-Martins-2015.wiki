@@ -1,6 +1,6 @@
 <strong>FrameWeb implemetation details</strong>
 
-FrameWeb implementation is composite different categories of EMF projects:
+FrameWeb implementation is composite by different EMF projects:
 <ul>
 	<li>The FrameWeb abstract syntax definition project:
 <ul>
@@ -20,11 +20,28 @@ FrameWeb implementation is composite different categories of EMF projects:
 </li>
 	<li>A set of FrameWeb projects :
 <ul>
-	<li>;</li>
-	<li>.</li>
+	<li>Standard definitions:
+<ul>
+	<li><a href="https://github.com/bfmartins/FrameWeb-Martins-2015/tree/master/br.ufes.inf.nemo.FrameWeb_Martins2015.standard.HTML4">br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.HTML4</a>;</li>
+	<li><a href="https://github.com/bfmartins/FrameWeb-Martins-2015/tree/master/br.ufes.inf.nemo.FrameWeb_Martins2015.standard.HTML5">br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.HTML5</a>;</li>
+	<li><a href="https://github.com/bfmartins/FrameWeb-Martins-2015/tree/master/br.ufes.inf.nemo.FrameWeb_Martins2015.standard.JSTL">br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.JSTL</a>.</li>
+</ul>
+</li>
+	<li>Framework definitions:
+<ul>
+	<li><a href="https://github.com/bfmartins/FrameWeb-Martins-2015/tree/master/br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.MVC.JSF">br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.MVC.JSF</a>;</li>
+	<li><a href="https://github.com/bfmartins/FrameWeb-Martins-2015/tree/master/br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.Struts2">br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.Struts2</a>;</li>
+	<li><a href="https://github.com/bfmartins/FrameWeb-Martins-2015/tree/master/br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.VRaptor">br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.VRaptor</a>;</li>
+	<li>br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.Hibernate;</li>
+</ul>
+</li>
+	<li>FrameWeb case of studies:
+<ul>
+	<li><a href="https://github.com/bfmartins/FrameWeb-Martins-2015/tree/master/br.ufes.inf.nemo.FrameWeb_Martins2015.proof.Borlini2014">br.ufes.inf.nemo.FrameWeb_Martins2015.proof.Borlini2014</a>;</li>
+	<li><a href="https://github.com/bfmartins/FrameWeb-Martins-2015/tree/master/br.ufes.inf.nemo.FrameWeb_Martins2015.proof.Prado2015">br.ufes.inf.nemo.FrameWeb_Martins2015.proof.Prado2015</a>.</li>
 </ul>
 </li>
 </ul>
-&nbsp;
-
+</li>
+</ul>
 &nbsp;
