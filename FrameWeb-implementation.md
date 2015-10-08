@@ -49,7 +49,7 @@ FrameWeb implementation is composite by different EMF projects:
 	<li>SCAP (portuguese only):
 <ul>
 	<li>Elicitation requirements and Analysis (<a href="http://www.inf.ufes.br/~vitorsouza/wp-content/uploads/academia-br-supervisions-2014-duarte.pdf">Borlini2014</a> and <a href="http://www.inf.ufes.br/~vitorsouza/wp-content/uploads/academia-br-supervisions-2015-prado.pdf">Prado2015</a>);</li>
-	<li>SCAP implementations (Borlini2014 and <a href="https://github.com/vitorsouza/tcc-rodolfo-prado">Prado2015</a>).</li>
+	<li>SCAP implementations (<a href="http://www.inf.ufes.br/~vitorsouza/wp-content/uploads/academia-br-supervisions-2014-duarte.pdf"> Borlini2014</a> and <a href="https://github.com/vitorsouza/tcc-rodolfo-prado">Prado2015</a>).</li>
 </ul>
 </li>
 </ul>
