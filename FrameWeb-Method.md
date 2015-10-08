@@ -31,14 +31,29 @@ Other related publications can be found at the <a href="http://nemo.inf.ufes.br/
 	<li>To design FrameWeb meta-model, adding the necessary improvements;</li>
 	<li>To develop a simple Tree View FrameWeb prototype tool;</li>
 	<li>To model a set of different frameworks (JSF, Struts2, VRaptor, JPA, Hibernate, and others) and standards (JSTL, HTML4, and others) definitions for FrameWeb use.</li>
+	<li>Publication of our study on a representative scientific event.</li>
+	<li>To develop and implement all OCL metamodel validations;</li>
 </ul>
 <strong>Research next commitments:</strong>
 <ul>
-	<li>To develop and implement all OCL validations;</li>
 	<li>To develop a Graphical FrameWeb prototype tool;</li>
-	<li>To develop a FrameWeb Method ontology.</li>
+	<li>To evaluate the contributions made by students during DWWS classes;</li>
+	<li>Use this evaluation to define and/or made the necessary improvements on FrameWeb;</li>
+	<li>Publication of our Ms.C. dissertation.</li>
 </ul>
-
+<strong>Research next work:</strong>
+<ul>
+	<li> To made a FrameWeb Method ontology study:
+	<li>Define a ontology to each framework cathegory according the metamodel definitions, to guide the next work of adding other frameworks;</li>
+	<li>Define a general metamodel ontology to guide the next work of improve new framework categories;</li>
+	<li>To add on FrameWeb  some already known technologies:
+	<li>New categorie of frameworks:
+	<li>HTML 5;</li>
+	<li>Jena framework (ontologies category);</li>
+	<li>AJAX;</li>
+	<li>To develop a import functionality from UML to FrameWeb for class diagrams (from astah for instance);
+	<li>To test the developed tools in a DWWS studants class for evaluation.</li>
+</ul>
 <strong>References</strong>
 <ol>
 	<li>V. E. S. Souza and R. A. Falbo,<a href="http://dl.acm.org/citation.cfm?doid=1352694.1352698">“FrameWeb: A Framework-based Design Method for Web Engineering”</a>, in Proc. of the 2007 Euro American Conference on Telematics and Information Systems, 2007.</li>
