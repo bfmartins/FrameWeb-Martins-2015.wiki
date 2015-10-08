@@ -39,6 +39,7 @@ Other related publications can be found at the <a href="http://nemo.inf.ufes.br/
 </ul>
 <strong>Research next commitments:</strong>
 <ul>
+	<li>Add the necessary improvements to add AJAX on FrameWeb;</li>
 	<li>To develop a Graphical FrameWeb prototype tool;</li>	
 	<li>Publication of our Ms.C. dissertation.</li>
 </ul>
