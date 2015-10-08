@@ -31,13 +31,13 @@ Other related publications can be found at the <a href="http://nemo.inf.ufes.br/
 	<li>To design FrameWeb meta-model, adding the necessary improvements;</li>
 	<li>To develop a simple Tree View FrameWeb prototype tool;</li>
 	<li>To model a set of different frameworks (JSF, Struts2, VRaptor, JPA, Hibernate, and others) and standards (JSTL, HTML4, and others) definitions for FrameWeb use.</li>
-	<li>Publication of our study on a representative scientific event.</li>
+	<li>Publication of our study on a representative scientific event (<a href="http://webmedia2015.icomp.ufam.edu.br/index.php/presentation/accepted-papers">WebMedia-2015</a>).</li>
 	<li>To develop and implement all OCL metamodel validations;</li>
+	<li>To evaluate the contributions made by students during DWWS classes;</li>
 </ul>
 <strong>Research next commitments:</strong>
 <ul>
-	<li>To develop a Graphical FrameWeb prototype tool;</li>
-	<li>To evaluate the contributions made by students during DWWS classes;</li>
+	<li>To develop a Graphical FrameWeb prototype tool;</li>	
 	<li>Use this evaluation to define and/or made the necessary improvements on FrameWeb;</li>
 	<li>Publication of our Ms.C. dissertation.</li>
 </ul>
