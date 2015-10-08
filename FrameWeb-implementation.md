@@ -31,7 +31,8 @@ FrameWeb implementation is composite by different EMF projects:
 <ul>
 	<li><a href="https://github.com/bfmartins/FrameWeb-Martins-2015/tree/master/br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.MVC.JSF">br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.MVC.JSF</a>;</li>
 	<li><a href="https://github.com/bfmartins/FrameWeb-Martins-2015/tree/master/br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.Struts2">br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.Struts2</a>;</li>
-	<li><a href="https://github.com/bfmartins/FrameWeb-Martins-2015/tree/master/br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.VRaptor">br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.VRaptor</a>;</li>
+	<li><a href="https://github.com/bfmartins/FrameWeb-Martins-2015/tree/master/br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.VRaptor3">br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.VRaptor3</a>;</li>
+	<li><a href="https://github.com/bfmartins/FrameWeb-Martins-2015/tree/master/br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.VRaptor4">br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.VRaptor4</a>;</li>
 	<li>br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.JPA;</li>
 	<li>br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.Hibernate.</li>
 </ul>
