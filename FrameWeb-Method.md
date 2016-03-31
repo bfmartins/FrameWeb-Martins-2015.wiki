@@ -58,10 +58,7 @@ Other related publications can be found at the <a href="http://nemo.inf.ufes.br/
 </ul>
 <strong>References</strong>
 <ol>
-
-	[bibtex file=http://inf.ufes.br/~bfmartins/wp-content/papercite-data/bib/fw07-pub.bib group=year group_order=desc]
-	[bibtex file=http://inf.ufes.br/~bfmartins/wp-content/papercite-data/bib/fw15-pub.bib group=year group_order=desc]
-
+	<li>B. F. Martins and V. E. S. Souza, “A Model-Driven Approach for the Design of Web Information Systems based on Frameworks,” in Proc. of the 21st Brazilian Symposium on Multimedia and the Web, Manaus, AM, Brazil, 2015, pp. 41-48.</li>
 	<li>V. E. S. Souza and R. A. Falbo,<a href="http://dl.acm.org/citation.cfm?doid=1352694.1352698">“FrameWeb: A Framework-based Design Method for Web Engineering”</a>, in Proc. of the 2007 Euro American Conference on Telematics and Information Systems, 2007.</li>
 	<li>V. E. S. Souza, <a href="http://www.inf.ufes.br/~vitorsouza/wp-content/papercite-data/pdf/souza-masterthesis07.pdf">“FrameWeb: um Método baseado em Frameworks para o Projeto de Sistemas de Informação Web"</a> (only Portuguese), Universidade Federal do Espírito Santo 2007.</li>
 </ol>
