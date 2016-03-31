@@ -4,7 +4,7 @@
 
 <em>"The FrameWeb is a design method for Web System Information (WIS) development based on frameworks"</em>.
 
-This method was proposed in 2007 as the <a href="http://www.inf.ufes.br/~vitorsouza/">Victor E.Silva Souza</a> Ms. C Thesis [1] and [2].
+This method was proposed in 2007 as the <a href="http://www.inf.ufes.br/~vitorsouza/">Victor E.Silva Souza</a> Ms. C Thesis [2] and [3].
 
 We are now working on a FrameWeb Method upgrade (<a title="FrameWeb 2015" href="http://inf.ufes.br/~bfmartins/?page_id=439">FrameWeb 2015</a>) adding a set of new technologies and resources.
 
@@ -12,7 +12,7 @@ More details about the FrameWeb Method can be found at the <a href="http://nem
 
 <strong>FrameWeb 2015</strong>
 
-With the pass of the time arise the necessity to enlarge the <a href=" http://inf.ufes.br/~bfmartins/?page_id=495">FrameWeb 2007</a> method capacity, not only adding new frameworks and technologies but allowing greater flexibility at this process.
+With the pass of the time arise the necessity to enlarge the <a href=" http://inf.ufes.br/~bfmartins/?page_id=495">FrameWeb 2007</a> method capacity, not only adding new frameworks and technologies but allowing greater flexibility at this process. The new version is presented on [1].
 
 <strong>Proposal</strong>
 
