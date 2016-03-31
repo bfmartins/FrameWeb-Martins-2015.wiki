@@ -12,7 +12,7 @@ More details about the FrameWeb Method can be found at the <a href="http://nem
 
 <strong>FrameWeb 2015</strong>
 
-With the pass of the time arise the necessity to enlarge the <a href=" http://inf.ufes.br/~bfmartins/?page_id=495">FrameWeb 2007</a> method capacity, not only adding new frameworks and technologies but allowing greater flexibility at this process. The new version is presented on [1].
+With the pass of the time arise the necessity to enlarge the <a href=" http://inf.ufes.br/~bfmartins/?page_id=495">FrameWeb 2007</a> method capacity, not only adding new frameworks and technologies but allowing greater flexibility at this process. The new version is firstly presented 2015 [1].
 
 <strong>Proposal</strong>
 
@@ -36,25 +36,22 @@ Other related publications can be found at the <a href="http://nemo.inf.ufes.br/
 	<li>Use this evaluation to define and/or made more necessary improvements on FrameWeb;</li>
 	<li>To develop and implement all OCL metamodel validations;</li>
 	<li>To evaluate the contributions made by students during DWWS classes.</li>
+	<li>Add the necessary improvements to add AJAX on FrameWeb;</li>
 </ul>
 <strong>Research next commitments:</strong>
 <ul>
-	<li>Add the necessary improvements to add AJAX on FrameWeb;</li>
 	<li>To develop a Graphical FrameWeb prototype tool;</li>	
 	<li>Publication of our Ms.C. dissertation.</li>
 </ul>
-<strong>Research next work:</strong>
+<strong>Research future work proposes:</strong>
 <ul>
-	<li> To made a FrameWeb Method ontology study:
+	<li>To made a FrameWeb Method ontology study:
 	<li>Define a ontology to each framework cathegory according the metamodel definitions, to guide the next work of adding other frameworks;</li>
 	<li>Define a general metamodel ontology to guide the next work of improve new framework categories;</li>
-	<li>To add on FrameWeb  some already known technologies:
-	<li>New categorie of frameworks:
-	<li>HTML 5;</li>
-	<li>Jena framework (ontologies category);</li>
-	<li>AJAX;</li>
+	<li>New categories of frameworks, for instance: Jena framework (ontologies category);</li>
 	<li>To develop a import functionality from UML to FrameWeb for class diagrams (from astah for instance);
-	<li>To test the developed tools in a DWWS studants class for evaluation.</li>
+	<li>To test the developed graphical tool in a DWWS studants class for evaluation;</li>
+	<li>To made a more formal FrameWeb Method applicability study.
 </ul>
 <strong>References</strong>
 <ol>
