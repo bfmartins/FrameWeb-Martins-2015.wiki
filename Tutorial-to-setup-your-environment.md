@@ -10,10 +10,10 @@ To setup the environment for development, follow the steps below:
 	<li><a href="http://www.eclipse.org/ecoretools/">Ecore Tools</a>;</li>
 	<li><a href="http://www.obeodesigner.com/">OBEO Designer</a>;</li>
 	<li><a href="http://www.eclipse.org/modeling/mdt/?project=ocl">OCL Tools</a>;</li>
-	<li><a href="http://www.eclipse.org/sirius/">Sirius</a>;</li>
+	<li><a href="http://www.eclipse.org/sirius/">Sirius</a>.</li>
 </ul>
-</li>
-	<li>Install the Eclipse <a href="http://www.eclipse.org/modeling/mdt/downloads/?project=uml2">UML Plug-in</a>. For more information about Eclipse UML Plug-in access the <a href="http://wiki.eclipse.org/MDT-UML2">Eclipse MTD wiki</a>.</li>
+	<li>Install the Eclipse <a href="http://www.eclipse.org/modeling/mdt/downloads/?project=uml2">UML Plug-in</a>. For more information about Eclipse UML Plug-in access the <a href="http://wiki.eclipse.org/MDT-UML2">Eclipse MTD wiki</a>;</li>
+	<li>To work with graphical environment, open <em>"Help &gt;&gt; Eclipse Marketplace"</em> menu and install the Obeo Designer Community.</li>
 </ol>
 Now you are ready to import FrameWeb projects.
 
