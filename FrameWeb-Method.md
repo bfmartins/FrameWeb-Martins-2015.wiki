@@ -18,7 +18,7 @@ With the pass of the time arise the necessity to enlarge the <a href=" http://in
 
 In this work we propose some important features for FrameWeb method:
 <ol>
-	<li>A meta-model for FrameWeb, fully-compliant with UML 2.0, serving as the formal abstract syntax for the FrameWeb language, based on the UML profile proposed in[1] with the necessary revisions;</li>
+	<li>A meta-model for FrameWeb, fully-compliant with UML 2.0, serving as the formal abstract syntax for the FrameWeb language, based on the UML profile proposed in [2] with the necessary revisions;</li>
 	<li>A flexible approach which allows different frameworks instances to be used with FrameWeb, allowing the designer to choose which combination is more appropriate according the software requirements and organizational context;</li>
 	<li>A FrameWeb design tool prototype, which uses the \frameweb meta-model as foundation and can help designers on applying the method to the development of a particular Web Information System (WIS).</li>
 </ol>
