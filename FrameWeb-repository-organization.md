@@ -1,4 +1,4 @@
-<strong>FrameWeb implemetation details</strong>
+<strong>FrameWeb repository organization details</strong>
 
 FrameWeb implementation is composite by different EMF projects:
 <ul>
@@ -18,7 +18,7 @@ FrameWeb implementation is composite by different EMF projects:
 	<li><a href="https://github.com/bfmartins/FrameWeb-Martins-2015/tree/master/br.ufes.inf.nemo.FrameWeb_Martins2015.design">br.ufes.inf.nemo.FrameWeb_Martins2015.design</a>.</li>
 </ul>
 </li>
-	<li>A set of FrameWeb projects :
+	<li>A set of FrameWeb libraries (Framework Definitions):
 <ul>
 	<li>Standard definitions:
 <ul>
@@ -27,33 +27,44 @@ FrameWeb implementation is composite by different EMF projects:
 	<li><a href="https://github.com/bfmartins/FrameWeb-Martins-2015/tree/master/br.ufes.inf.nemo.FrameWeb_Martins2015.standard.JSTL">br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.JSTL</a>.</li>
 </ul>
 </li>
-	<li>Framework definitions:
+	<li>MVC framework definitions:
 <ul>
 	<li><a href="https://github.com/bfmartins/FrameWeb-Martins-2015/tree/master/br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.MVC.JSF">br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.MVC.JSF</a>;</li>
 	<li><a href="https://github.com/bfmartins/FrameWeb-Martins-2015/tree/master/br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.Struts2">br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.Struts2</a>;</li>
 	<li><a href="https://github.com/bfmartins/FrameWeb-Martins-2015/tree/master/br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.VRaptor3">br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.VRaptor3</a>;</li>
 	<li><a href="https://github.com/bfmartins/FrameWeb-Martins-2015/tree/master/br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.VRaptor4">br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.VRaptor4</a>;</li>
-	<li>br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.JPA;</li>
-	<li>br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.Hibernate.</li>
 </ul>
+</li>
+	<li>ORM framework definitions:
+<ul>
+	<li><a href="https://github.com/bfmartins/FrameWeb-Martins-2015/tree/master/br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.ORM.JPA">br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.JPA;</li>
+	<li><a href="https://github.com/bfmartins/FrameWeb-Martins-2015/tree/master/br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.ORM.Hibernate">br.ufes.inf.nemo.FrameWeb_Martins2015.frameworks.Hibernate.</li>
+</ul>
+</li>
 </li>
 	<li>FrameWeb proof of concept (SCAP Designs):
 <ul>
-	<li>br.ufes.inf.nemo.FrameWeb_Martins2015.proof.Souza2007;</li>
+	<li><a href="https://github.com/bfmartins/FrameWeb-Martins-2015/tree/master/br.ufes.inf.nemo.FrameWeb_Martins2015.proof.Souza2007">br.ufes.inf.nemo.FrameWeb_Martins2015.proof.Souza2007;</li>
 	<li><a href="https://github.com/bfmartins/FrameWeb-Martins-2015/tree/master/br.ufes.inf.nemo.FrameWeb_Martins2015.proof.Borlini2014">br.ufes.inf.nemo.FrameWeb_Martins2015.proof.Borlini2014</a>;</li>
 	<li><a href="https://github.com/bfmartins/FrameWeb-Martins-2015/tree/master/br.ufes.inf.nemo.FrameWeb_Martins2015.proof.Prado2015">br.ufes.inf.nemo.FrameWeb_Martins2015.proof.Prado2015</a>.</li>
 </ul>
 </li>
 	<li>Other FrameWeb research data:
 <ul>
-	<li>SCAP (portuguese only):
+	<li>SCAP documentation(portuguese only):
 <ul>
 	<li>Elicitation requirements and Analysis (<a href="http://www.inf.ufes.br/~vitorsouza/wp-content/uploads/academia-br-supervisions-2014-duarte.pdf">Borlini2014</a> and <a href="http://www.inf.ufes.br/~vitorsouza/wp-content/uploads/academia-br-supervisions-2015-prado.pdf">Prado2015</a>);</li>
 	<li>SCAP implementations (<a href="http://www.inf.ufes.br/~vitorsouza/wp-content/uploads/academia-br-supervisions-2014-duarte.pdf"> Borlini2014</a> and <a href="https://github.com/vitorsouza/tcc-rodolfo-prado">Prado2015</a>).</li>
 </ul>
 </li>
+	<li>.jar files:
+<ul>
+	<li><a href="https://github.com/bfmartins/FrameWeb-Martins-2015/tree/master/br.ufes.inf.nemo.FrameWeb_Martins2015.jar">br.ufes.inf.nemo.FrameWeb_Martins2015.jar</a>.</li>
 </ul>
 </li>
+	<li>Wiki files:
+<ul>
+	<li><a href="https://github.com/bfmartins/FrameWeb-Martins-2015/tree/master/br.ufes.inf.nemo.FrameWeb_Martins2015.wiki">br.ufes.inf.nemo.FrameWeb_Martins2015.wiki</a>.</li>
 </ul>
 </li>
-</ul>
+</li>
